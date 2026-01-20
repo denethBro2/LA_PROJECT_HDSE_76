@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="02_Loose_Coupling" />
+        <module name="06_Setter_Method_Injection" />
+        <module name="07_Interface_Injection" />
+        <module name="01_Tight_Coupling" />
+        <module name="04_Property_Injection" />
+        <module name="05_Constructor_Injection" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="03_Dependency_Injection" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

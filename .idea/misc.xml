@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/01_Tight_Coupling/pom.xml" />
+        <option value="$PROJECT_DIR$/02_Loose_Coupling/pom.xml" />
+        <option value="$PROJECT_DIR$/Dependency_Injection/pom.xml" />
+        <option value="$PROJECT_DIR$/04_Property_Injection/pom.xml" />
+        <option value="$PROJECT_DIR$/05_Constructor_Injection/pom.xml" />
+        <option value="$PROJECT_DIR$/06_Setter_Method_Injection/pom.xml" />
+        <option value="$PROJECT_DIR$/07_Interface_Injection/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
